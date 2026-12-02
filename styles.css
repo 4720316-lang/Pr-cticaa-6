@@ -1,0 +1,241 @@
+/* Estilos generales */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #160c28; /* Morado muy oscuro de fondo */
+    color: #f3e8ff;
+    line-height: 1.6;
+}
+
+
+/* Encabezado */
+header {
+    background: linear-gradient(135deg, #4c1d95, #7e22ce, #a855f7);
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 4px solid #e879f9;
+}
+
+
+header h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: 4px;
+    color: #ffffff;
+    text-shadow: 3px 3px 0px #2e1065;
+}
+
+
+.subtitulo {
+    font-size: 1.1rem;
+    margin-top: 8px;
+    color: #f3e8ff;
+    font-weight: 400;
+}
+
+
+/* Menú de navegación */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+
+nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.25);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+
+nav a:hover {
+    background-color: #e879f9;
+    color: #160c28;
+    transform: scale(1.05);
+}
+
+
+/* Contenedor principal */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+
+/* Estilo de tarjetas para cada sección */
+.tarjeta {
+    background-color: #241342;
+    border: 1px solid #581c87;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+
+h2 {
+    color: #d8b4fe;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #7e22ce;
+    padding-bottom: 8px;
+}
+
+
+h3 {
+    color: #f0abfc;
+    margin-bottom: 12px;
+}
+
+
+/* Sección Biografía */
+.bio-contenido {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+
+.imagen-bio {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #a855f7;
+}
+
+
+.bio-contenido p {
+    margin-bottom: 15px;
+}
+
+
+/* Sección Listados */
+.listas-contenedor {
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+}
+
+
+.columna {
+    flex: 1;
+    background-color: #1b0e33;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+
+.columna ol, .columna ul {
+    padding-left: 20px;
+}
+
+
+.columna li {
+    margin-bottom: 10px;
+}
+
+
+/* Sección Galería */
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+
+figure {
+    background-color: #1b0e33;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #6b21a8;
+}
+
+
+figure img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+
+figcaption {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #d8b4fe;
+}
+
+
+/* Sección Enlaces */
+.lista-enlaces {
+    list-style: none;
+    margin-top: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+
+.lista-enlaces a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #7e22ce;
+    color: #ffffff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+
+
+.lista-enlaces a:hover {
+    background-color: #a855f7;
+}
+
+
+/* Pie de página */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #0f071c;
+    color: #a855f7;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
+
+
+/* Adaptación para teléfonos móviles */
+@media (max-width: 768px) {
+    .bio-contenido, .listas-contenedor {
+        flex-direction: column;
+    }
+
+
+    .imagen-bio {
+        width: 100%;
+        height: auto;
+    }
+}
+
+
+
+
+
